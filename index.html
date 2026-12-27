@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Karate terminology</title>
+<meta name="description" content="Free practice for 105 Japanese karate terms, with a recorded voice, flashcards, quizzes, listening practice and a test. An unofficial study aid.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b3142c'/%3E%3Cpath d='M0 12h32v8H0z' fill='%23fff'/%3E%3Cpath d='M11 9h10v14H11z' fill='%231a1315'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0a0d);--ink:light-dark(#1b1214,#fdf3f1);--soft:light-dark(#6b5a5d,#c9b0b1);--line:light-dark(#e4d9da,#4b2a2f);--card:light-dark(#fff,#2b1216);--red:light-dark(#b3142c,#8d0f22);--redink:light-dark(#b3142c,#ff8f98);--yel:#ffd426;--good:light-dark(#12693c,#7fdca8);--tint:light-dark(#fbeef0,#371a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 "Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:8px;border:2px solid var(--line);background:var(--card);padding:8px 16px;font-weight:700}
+button:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.in{max-width:1000px;margin:auto;padding-inline:max(16px,4vw)}
+header{background:var(--red);color:#fff;padding-top:22px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;font-weight:900;margin:0 0 6px;text-wrap:balance}
+#count{margin:0;font-size:17px}
+#belt{position:relative;height:134px;margin-top:16px;overflow:hidden}
+#belt .b{position:absolute;inset:18px 0 auto;height:40px;background:repeating-linear-gradient(#0000 0 6px,#0002 6px 7px),#fff;box-shadow:0 7px 0 #0003}
+#belt .y{background:repeating-linear-gradient(#0000 0 6px,#fff3 6px 7px),#1a1315;box-shadow:none;right:auto;width:0;transition:width .5s}
+#belt svg{position:absolute;left:50%;top:0;margin-left:-110px;width:220px;height:134px}
+.kl{stroke:#fff5}#yk{transition:width .5s}
+nav{display:flex;gap:4px;overflow-x:auto;padding-block:14px 10px}
+nav button{flex:none;border-color:transparent;background:none}
+nav [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.opts{display:flex;flex-wrap:wrap;gap:10px;padding-bottom:18px}
+.opts label{flex:1 1 200px;font-size:14px;color:var(--soft)}
+select,input{width:100%;min-height:46px;border:2px solid var(--line);border-radius:8px;background:var(--card);padding:8px 12px;font-size:16px;color:var(--ink)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--yel)}
+.meta{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--soft);margin-block:8px}
+.face{width:100%;min-height:250px;display:grid;place-content:center;justify-items:center;text-align:center;gap:10px;background:var(--tint);border:0;border-radius:14px;padding:28px 18px}
+button.face:hover{box-shadow:inset 0 0 0 2px var(--redink)}
+.q{font-size:clamp(26px,5vw,44px);line-height:1.15;font-weight:900;text-wrap:balance;overflow-wrap:break-word;max-width:100%}
+.a{color:var(--redink)}.k{font:400 clamp(60px,12vw,96px)/1.1 "Yuji Syuku","Hiragino Mincho ProN",serif}
+.hint{font-size:15px;color:var(--soft);max-width:52ch;margin:0;font-weight:500}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.row>*{flex:1 1 150px}
+.pri{background:var(--yel);border-color:var(--yel);color:#1b1214}
+.ch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.ch button{text-align:left;padding:13px 16px;font-size:17px;line-height:1.3}
+.ok,.ch .ok{border-color:var(--good);box-shadow:inset 0 0 0 1px var(--good);color:var(--good)}.no,.ch .no{border-color:var(--redink);color:var(--redink)}
+.fb{margin:12px 0 0;font-weight:700;min-height:24px}.fb.ok{color:var(--good);box-shadow:none}
+h2{font-size:26px;line-height:1.2;font-weight:900;margin:6px 0 10px}h3{font-size:19px;margin:28px 0 4px}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) 44px;gap:8px;align-items:center;border-bottom:1px solid var(--line);min-height:48px;padding-block:3px}
+li b{font-weight:700}li small{display:block;color:var(--soft);font-size:13px}
+.sy{font-size:clamp(17px,2.6vw,21px);font-weight:700}.sy i{font-style:normal;opacity:.5}li .sy{font-size:14px;font-weight:500;color:var(--soft)}
+.big{width:96px;height:96px;border-radius:50%;padding:0;display:grid;place-items:center}.big svg{width:44px;height:44px}
+.known b::after{content:"";display:inline-block;width:18px;height:7px;border-radius:2px;background:#1a1315;border:1px solid var(--soft);margin-left:8px}
+.say{padding:0;width:44px;min-width:44px;display:grid;place-items:center;border-color:transparent;background:none}
+.face+.sayrow{text-align:center;margin-top:10px}.sayrow{display:flex;justify-content:center;gap:10px}.fb~.sayrow{justify-content:flex-start;margin-top:8px}.sayrow .say{display:inline-flex;gap:8px;align-items:center;width:auto;padding:0 14px;border-color:var(--line)}
+footer{color:var(--soft);font-size:14px;padding-block:36px 40px}footer h2{color:var(--ink)}footer a,footer b{color:var(--ink)}footer p{max-width:70ch;margin:0 0 10px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:600px){header{padding-top:14px}h1{font-size:28px}#count{font-size:15px}.face{min-height:150px;padding:18px 14px}.opts{gap:8px;padding-bottom:12px}.opts label{flex:1 1 140px;font-size:13px}select{padding:8px 6px}#belt{margin-top:0;height:112px;}#belt .b{top:12px;height:32px}#belt svg{height:112px;width:220px;top:-2px}nav{gap:0;padding-block:8px}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}nav button{padding:6px;font-size:14.5px}.opts label{flex-basis:140px}.ch{grid-template-columns:minmax(0,1fr);gap:8px}.ch button{padding:10px 14px}}
+</style></head><body>
+<header><div class="in"><h1>Karate terminology</h1><p id="count">Learn all 105 terms to turn the belt black.</p></div>
+<div id="belt" aria-hidden="true"><div class="b"></div><div class="b y" id="yb"></div>
+<svg viewBox="0 0 220 134"><defs><clipPath id="yc"><rect id="yk" x="0" y="0" width="0" height="134"/></clipPath>
+<g id="kn" stroke="#0005" stroke-width="1.5" stroke-linejoin="round"><path d="M96 46 40 104l30 24 52-66z"/><path d="M124 46l56 58-30 24-52-66z"/><path d="M60 108l38-44M52 101l38-42M160 108l-38-44M168 101l-38-42" fill="none"/><path d="M78 12q32-10 64 0l8 26-8 28q-32 10-64 0l-8-28z"/><path d="M76 24q34-9 68 0M72 38h76M76 52q34 9 68 0" fill="none"/></g></defs>
+<use href="#kn" fill="#fff"/><g clip-path="url(#yc)"><use href="#kn" fill="#1a1315"/><use href="#kn" fill="none" class="kl"/></g></svg></div></header>
+<main class="in">
+<nav id="nav" aria-label="Practice mode"></nav>
+<div class="opts" id="opts">
+<label>Terms<select id="set"><option value="all">Everything (105)</option><option value="new">Still learning</option></select></label>
+<label>Section<select id="sec"></select></label>
+<label id="dirl">Ask me<select id="dir"><option value="f">English to Japanese</option><option value="r">Japanese to English</option><option value="m">A mix of both</option></select></label></div>
+<section id="stage" aria-live="polite"></section>
+</main>
+<footer class="in"><h2>How to say it</h2>
+<p>Dots split a word into syllables. Say them evenly, with no strong stress on any one. A line over a vowel, as in d<b>ō</b>·j<b>ō</b>, means hold it for two beats. Vowels stay the same everywhere: <b>a</b> as in father, <b>i</b> as in machine, <b>u</b> as in rule with relaxed lips, <b>e</b> as in met, <b>o</b> as in more. In <b>ei</b>, hold the e: rei sounds close to “ray”.</p>
+<p>A <span class="sy" style="font-size:inherit">faint l<i>e</i>tter</span> is whispered. A double letter, as in ma·wat·te, is a short stop. The Japanese r is a quick tap, close to the tt in “butter”.</p>
+<p>Large words use the spellings on the US Yoshukai sheet. The guide and the voice follow standard Japanese, and a note says so where the two differ. The voice is computer-made. If your instructor says a word differently, follow your instructor.</p>
+<p>A term counts as learned after two correct answers in a row, and a miss puts it back in practice.</p>
+<p id="saved"></p><button id="reset">Reset progress</button>
+<p style="margin-top:20px;font-size:16px">Created by <b>Aditya Shauryavardhan Singh</b>. <a href="https://www.linkedin.com/in/aditya-shauryavardhan-singh-043742216" target="_blank" rel="noopener">Follow on LinkedIn</a></p>
+<p>An unofficial study aid based on the terminology sheet of the <a href="https://usyka.com/">US Yoshukai Karate Association</a>. Voice made with Open JTalk and HTS voice “tohoku-f01” (© 2015 Intelligent Communication Network Laboratory, Tohoku University, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p></footer>
+<script src="clips.js"></script>
+<script>
+{
+// [english, japanese (sheet spelling), options{q: full question, n: note, ok: also accepted, k: kanji}]
+// SAY: how to say it. Dots split syllables, a letter in brackets is whispered. clips.js holds the recording for each id, as base64 MP3.
+const SAY={"gen0": "bei·ko·ku yō·shū·kai",
+"gen2": "ya·ta·no ka·ga·mi",
+"pre0": "h(i)·to·tsu, rei·gi·o o·mon·zu·be·shi",
+"pre1": "h(i)·to·tsu, tai·do·o i·ma·shi·mu·be·shi",
+"pre2": "h(i)·to·tsu, gen·go·o ts(u)·tsu·shi·mu·be·shi",
+"pre3": "h(i)·to·tsu, i·ki·o sa·kan·ni su·be·shi",
+"pre4": "h(i)·to·tsu, sei·ke·tsu·o mu·ne·to·su·be·shi",
+"kar0": "sen·sei",
+"kar1": "dō·jō",
+"kar2": "tsu·ki",
+"kar3": "ma·ki·wa·ra",
+"kar4": "kyū",
+"kar5": "yū·dan·sha",
+"kar6": "o·ha·yō",
+"kar7": "kon·ni·chi·wa",
+"kar8": "o·ya·su·mi·na·sai",
+"kar9": "sa·yō·na·ra",
+"kar10": "a·ri·ga·tō",
+"kar11": "ki·o·ts(u)·ke",
+"kar12": "rei",
+"kar13": "ki·ai",
+"kar14": "yō·i",
+"kar15": "ha·ji·me",
+"kar16": "ya·me",
+"kar17": "gi",
+"kar18": "o·bi",
+"kar19": "kai·mo·ku",
+"kar20": "mo·k(u)·sō",
+"kar21": "ya·su·me",
+"kar22": "ma·wat·te",
+"kar23": "mo·do·re",
+"sta0": "zen·k(u)·tsu·da·chi",
+"sta1": "sh(i)·ko·da·chi",
+"sta2": "u·chi·ha·chi·ji",
+"sta3": "mu·su·bi·da·chi",
+"sta4": "fu·dō·da·chi",
+"sta5": "ha·sa·mi·da·chi",
+"sta6": "ne·ko·a·shi·da·chi",
+"sta7": "hei·kō·da·chi",
+"sta8": "i·ai·go·shi·da·chi",
+"sta9": "ip·pon·a·shi·da·chi",
+"blo0": "jō·dan·u·ke",
+"blo1": "chū·dan u·chi·u·ke",
+"blo2": "chū·dan so·to·u·ke",
+"blo3": "ge·dan·u·ke",
+"blo4": "jū·ji·u·ke",
+"blo5": "shu·tō·u·ke",
+"blo6": "en·pi·u·ke",
+"blo7": "shō·tei·u·ke",
+"blo8": "hai·tō·u·ke",
+"blo9": "hai·shu·u·ke",
+"blo10": "hi·za·u·ke",
+"blo11": "ka·ki·wa·ke·u·ke",
+"str0": "sei·ken",
+"str1": "jō·dan tsu·ki",
+"str2": "chū·dan tsu·ki",
+"str3": "ge·dan tsu·ki",
+"str4": "gya·ku·tsu·ki",
+"str5": "shu·tō",
+"str6": "en·pi",
+"str7": "u·ra·ken",
+"str8": "shō·tei",
+"str9": "hai·tō",
+"str10": "hai·shu",
+"str11": "ts(u)·tsu·ken",
+"str12": "nu·k(i)·te",
+"kic0": "ma·e·ge·ri",
+"kic1": "ma·wa·shi·ge·ri",
+"kic2": "yo·ko·ge·ri",
+"kic3": "to·bi·yo·ko·ge·ri",
+"kic4": "ni·dan·ge·ri",
+"kic5": "u·shi·ro·ge·ri",
+"kic6": "ka·ke·ge·ri",
+"kic7": "u·shi·ro·ma·wa·shi ka·ke·ge·ri",
+"kic8": "to·bi·u·shi·ro ma·wa·shi·ge·ri",
+"kic9": "ko·ge·ri",
+"kic10": "ka·ka·to·o·to·shi",
+"kic11": "to·bi·ma·wa·shi ko·ge·ri",
+"are0": "ko·shi",
+"are1": "hai·so·ku",
+"are2": "so·k(u)·tō",
+"are3": "ka·ka·to",
+"cou0": "i·chi",
+"cou1": "ni",
+"cou2": "san",
+"cou3": "shi",
+"cou4": "go",
+"cou5": "ro·ku",
+"cou6": "sh(i)·chi",
+"cou7": "ha·chi",
+"cou8": "kyū",
+"cou9": "jū",
+"cal0": "ka·ra·te",
+"cal1": "nin",
+"cal2": "ta·ma·shī",
+"cal3": "wa",
+"cal4": "bei·ko·ku yō·shū·kai"};
+const SEC=[
+['gen','General information',[
+['US Yoshukai','Beikkou Yoshukai',{q:'What is US Yoshukai in Japanese?',n:'Also spelled Beikkoku on the sheet. Standard spelling: Beikoku.',ok:['beikkoku yoshukai','beikoku yoshukai']}],
+['Yoshukai byword','Patience',{q:'What is the Yoshukai byword?'}],
+['Outline of the patch','Yata No Kagami',{q:'What is the outline of the patch called?'}],
+['Yata No Kagami','Truth, Goodness, and Beauty',{q:'What does Yata No Kagami stand for?',ok:['truth goodness beauty']}],
+['US Yoshukai founder','Soke Yuki Koda, 8th Degree',{q:'Who founded US Yoshukai?',ok:['soke yuki koda','yuki koda','soke koda']}],
+['US Yoshukai director','Soshu David Koda, 7th Degree',{q:'Who is the US Yoshukai director?',ok:['soshu david koda','david koda']}],
+['US Yoshukai manager','Senpei Adrienne Koda, 3rd Degree',{n:'The association’s website gives the title Kyokucho.',q:'Who is the US Yoshukai manager?',ok:['senpei adrienne koda','adrienne koda']}],
+['US Yoshukai Karate headquarters','Montgomery, Alabama',{q:'Where is the US Yoshukai Karate headquarters?',ok:['montgomery']}],
+['US Yoshukai was founded in','1969',{q:'What year was US Yoshukai founded?',w:['1944','1997','1979']}],
+['Soshu Koda lived','1944-1997',{q:'When did Soshu Koda live?',w:['1969-1997','1944-1969','1934-1987'],n:'Worded as on the sheet. The association’s website calls the founder Soke Koda and the current director Soshu Koda, so check with your instructor who is meant.'}]]],
+['pre','Five precepts',[
+['Respect and Manners','Hitotsu Reigi O Omonzu Beshi',{n:'Precept 1'}],
+['Be Prudent in Action','Hitotsu Taido O Imashimu Beshi',{n:'Precept 2'}],
+['Be Prudent in Speech','Hitotsu Gengo O Tsutsushimu Beshi',{n:'Precept 3'}],
+['Keep High Spirited','Hitotsu Iki O Sakani Subeshi',{n:'Precept 4'}],
+['Keep Yourself Clean','Hitotsu Seiketsu O Muneto Subeshi',{n:'Precept 5'}]]],
+['kar','Karate related terms',[
+['Instructor','Sensei'],['Karate School','Dojo'],['Fist to Hip','Tsuki'],['Punching Board','Makiwara'],['Under Black Belt','Kyu'],['Black Belt','Yudansha'],['Good Morning','Ohayo'],['Good Afternoon','Konichiwa',{n:'Standard spelling: konnichiwa.'}],['Good Night','Oyasumi Nasai'],['Good Bye','Sayonara'],['Thank You','Arigato'],
+['Attention','Kiyotsuke',{n:'Standard spelling: ki o tsuke.',ok:['kiotsuke','kiwotsuke']}],['Bow','Rei'],['Yell','Kiyai',{n:'Standard spelling: kiai.',ok:['kiai']}],['Prepare','Yoi'],['Begin','Hajime'],['Finish','Yame'],['Uniform','Gi'],['Belt','Obi'],['Open Eyes','Kaimoku'],['Close Eyes','Mokuso'],['Relax','Yasume'],
+['Turn Around','Mawade',{n:'Standard spelling: mawatte.',ok:['mawatte']}],['Back (Return)','Midore',{n:'Standard spelling: modore.',ok:['modore'],en2:['back','return']}]]],
+['sta','Stances',[
+['Front Stance','Zenkutsudachi'],['Straddle Stance','Shikodachi'],['Ready Stance','Uchihachiji'],['Attention Stance','Musobidachi',{n:'Standard spelling: musubi dachi.',ok:['musubidachi']}],
+['Immovable Stance','Fudodachi'],['Scissor Stance','Hasamidachi'],['Cat Stance','Nekko Ashi Dachi',{n:'Standard spelling: neko ashi dachi.'}],['Parallel Stance','Heikodachi'],['Sword Stance','Iai Goshidachi'],['One Legged Stance','Ippon Ashi Dachi']]],
+['blo','Blocks',[
+['Upper Block','Jodan Uke'],['Inside Center Block','Chuudan Uchi Uke'],['Outside Center Block','Chuudan Soto Uke'],['Down Block','Gedan Uke'],
+['Crosshand Block','Juji Uke'],['Knifehand Block','Shuto Uke'],['Elbow Block','Embi Uke',{n:'Standard spelling: enpi uke. Said with a p.',ok:['empi uke']}],['Palm Heel Block','Shote Uke',{n:'Standard spelling: shotei uke.'}],['Ridge Hand Block','Haito Uke'],['Back Hand Block','Haisho Uke',{n:'Standard spelling: haishu uke.'}],['Knee Block','Hiza Uke'],['Wedge Block','Kakiwake Uke']]],
+['str','Strikes',[
+['Fist','Seiken'],['Upper Punch','Jodan Tsuki',{n:'You may also hear jodan zuki.'}],['Center Punch','Chuudan Tsuki',{n:'You may also hear chudan zuki.'}],['Down Punch','Gedan Tsuki',{n:'You may also hear gedan zuki.'}],['Reverse Punch','Gyaku Tsuki',{n:'You may also hear gyaku zuki.'}],
+['Knife Hand','Shuto'],['Elbow Strike','Embi',{n:'Standard spelling: enpi. Said with a p.',ok:['empi']}],['Back Fist','Uraken'],['Palm Strike','Shote',{n:'Standard spelling: shotei.'}],['Ridge Hand','Haito'],['Back Hand','Haisho',{n:'Standard spelling: haishu.'}],['Hammer Fist','Tsutsuken',{n:'Spoken as spelled on the sheet. Many karate schools say tettsui, so check this one with your instructor.'}],['Spear Hand','Nukite']]],
+['kic','Kicks',[
+['Front Kick','Mae Geri'],['Round Kick','Mawashi Geri'],['Side Kick','Yoko Geri'],
+['Flying Side Kick','Tobi Yoko Geri'],['Double Front Jump Kick','Nidan Geri'],['Back Kick','Ushiro Geri'],['Hook Kick','Kake Geri'],['Spinning Back Hook Kick','Ushiro Mawashi Kake Geri'],['Jump Spinning Back Kick','Tobi Ushiro Mawashi Geri'],['Crescent Kick','Ko Geri',{n:'Spoken as spelled on the sheet. Many karate schools say mikazuki geri.'}],['Axe Kick','Kakato Otoshi'],['Jump Spinning Crescent Kick','Tobi Mawashi Ko Geri']]],
+['are','Striking areas',[
+['Ball of the Foot','Koshi'],['Instep','Haisoku'],['Edge of the Heel','Sokuto'],['Bottom of the Heel','Kakato']]],
+['cou','Counting',[
+['One','Ichi'],['Two','Ni'],['Three','San'],['Four','Shi',{n:'You may also hear yon.',ok:['yon']}],['Five','Go'],['Six','Roku'],['Seven','Shichi',{n:'You may also hear nana.',ok:['nana']}],['Eight','Hatchi',{n:'Standard spelling: hachi.',ok:['hachi']}],['Nine','Kyuu',{n:'You may also hear ku.',ok:['ku']}],['Ten','Juu']]],
+['cal','Calligraphy',[
+['Empty Hand','Karate',{k:'空手'}],['Patience','Nin',{k:'忍'}],['Spirit','Tamashi',{k:'魂'}],['Harmony','Wa',{k:'和'}],['US Yoshukai','Beikkoku Yoshukai',{k:'米国養秀会'}]]]];
+const ALL=SEC.flatMap(([s,name,rows])=>rows.map(([en,ja,o={}],i)=>({id:s+i,s,name,en,ja,say:SAY[s+i],...o})));
+const BY=Object.fromEntries(ALL.map(t=>[t.id,t]));
+const MODES=[['cards','Flashcards'],['quiz','Quiz'],['listen','Listen'],['type','Type it'],['exam','Test'],['sheet','All terms']];
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const LS='kt-progress',store={get(k){try{return JSON.parse(localStorage[k])}catch{}},set(k,v){try{localStorage[k]=JSON.stringify(v);return true}catch{return false}}};
+
+// Progress: id -> [streak, time], kept in this browser only.
+let P=store.get(LS)||{};
+let booted=false,S=null,pref=Object.assign({mode:'cards',set:'all',sec:'',dir:'f'},store.get('kt-pref'));
+const lvl=t=>P[t.id]?.[0]||0,known=t=>lvl(t)>1;
+const save=()=>{const ok=store.set(LS,P);
+ $('saved').textContent=ok?'Progress is saved only in this browser, on this device. It does not follow you to another phone or computer, and clearing your browser data erases it.'
+  :'This browser is not letting the page save, so your progress will be lost when you close it.';
+ belt()};
+const mark=(t,ok)=>{P[t.id]=[ok?Math.min(lvl(t)+1,5):0,Date.now()];save()};
+
+function belt(){const n=ALL.filter(known).length,f=n/ALL.length,w=$('belt').clientWidth;
+ $('yb').style.width=f*100+'%';$('yk').style.width=Math.max(0,Math.min(220,f*w-(w/2-110)))+'px';
+ $('count').textContent=n===ALL.length?`All ${n} terms learned. You turned the belt black!`:n?`${n} of ${ALL.length} terms learned`:`Learn all ${ALL.length} terms to turn the belt black.`}
+const beltRO=new ResizeObserver(belt);beltRO.observe($('belt'));
+
+// Voice: recorded clips, so it sounds the same on every device.
+const au=new Audio();let auto=0;
+const urls={},clip=i=>urls[i]??=URL.createObjectURL(new Blob([Uint8Array.from(atob(window.CLIPS?.[i]||''),c=>c.charCodeAt())],{type:'audio/mpeg'}));
+const play=(t,slow)=>{auto=0;au.src=clip(t.id);au.preservesPitch=true;au.defaultPlaybackRate=au.playbackRate=slow?.65:1;au.play().catch(()=>{})};
+au.addEventListener('error',()=>{const m=$('snd');if(m)m.textContent='The sound did not load. Check your connection and try again.'});
+const ICON='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.5 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></svg>';
+const sayBtn=(t,txt='')=>t.say?`<button class="say" data-say="${t.id}" aria-label="Hear ${E(t.ja)}">${ICON}${txt}</button>`:'';
+const syl=t=>t.say?`<span class="sy">${E(t.say).replace(/\((.)\)/g,'<i>$1</i>')}</span>`:'';
+const heard=t=>t.say?`<div class="sayrow">${sayBtn(t,'Hear it')} <button class="say" data-say="${t.id}" data-slow="1">Slowly</button></div><p class="hint" id="snd" role="status"></p>`:'';
+
+const pool=()=>ALL.filter(t=>(!pref.sec||t.s===pref.sec)&&(pref.set!=='new'||!known(t))&&(pref.mode!=='listen'||t.say));
+// General information only makes sense asked one way.
+const dirOf=t=>pref.mode==='listen'?'r':t.s==='gen'?'f':pref.dir==='m'?(Math.random()<.5?'f':'r'):pref.dir;
+const ask=(t,d)=>d==='f'?t.q||t.en:t.ja,ans=(t,d)=>d==='f'?t.ja:t.en;
+function choices(t,d){const right=ans(t,d);
+ let w=t.w||[...new Set(ALL.filter(x=>x.s===t.s&&x!==t).map(x=>ans(x,d)))];
+ if(t.s==='gen'&&!t.w){const deg=/Degree/.test(right);w=deg?[...w.filter(x=>/Degree/.test(x)),'Soke Yuki Koda, 7th Degree']:w.filter(x=>!/Degree|\d/.test(x))}
+ return shuf([right,...shuf(w.filter(x=>x!==right)).slice(0,3)])}
+const card=t=>{const d=dirOf(t);return{id:t.id,d,c:/quiz|exam|listen/.test(pref.mode)?choices(t,d):0}};
+function start(ids){const m=pref.mode;if(m==='sheet'){S=null;draw();return}
+ const p=ids?ids.map(i=>BY[i]):pool();
+ const pick=m==='exam'?shuf(p).slice(0,20):shuf(p).sort((a,b)=>lvl(a)-lvl(b)).slice(0,ids?99:10);
+ if(!p.length){S={mode:m,none:1};draw();return}
+ S={mode:m,q:pick.map(card),i:0,step:0,pick:null,log:[],total:pick.length,done:false};auto=booted;draw(booted)}
+
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/ou/g,'o').replace(/(.)\1+/g,(m,c)=>/\d/.test(c)?m:c);
+function dist(a,b){let r=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(r[j]+1,n[j-1]+1,r[j-1]+(a[i-1]!==b[j-1]));r=n}return r[b.length]}
+// 2 = right, 1 = right with a small spelling slip, 0 = wrong
+function check(t,d,v){const g=norm(v);if(!g)return 0;
+ const of=x=>d==='f'?[x.ja,...(x.ok||[]),...(x.say?[x.say.replace(/[()]/g,'').replace(/[āīūō]/g,c=>'aiuo'['āīūō'.indexOf(c)])]:[])]:[x.en,...(x.en2||[]),...(x.s==='kar'?[]:[x.en.replace(/ (Stance|Block|Kick|Punch)$/,'')])];
+ const good=of(t).map(norm);
+ if(t.s==='pre'&&d==='f')good.push(good[0].replace(/^hitotsu/,''));
+ if(good.includes(g))return 2;
+ if(ALL.some(x=>x!==t&&x.s===t.s&&of(x).map(norm).includes(g))||/\d/.test(good[0]+g))return 0;
+ return good.some(x=>{const L=x.length;return dist(g,x)<=(L<5?0:L<12?1:L<18?2:4)})?1:0}
+
+const face=(t,d,open)=>`<span class="hint">${E(t.name)}</span>${t.k?`<span class="k" lang="ja">${t.k}</span>`:''}<span class="q">${E(ask(t,d))}</span>${open?`<span class="q a">${E(ans(t,d))}</span>${syl(t)}${t.n?`<span class="hint">${E(t.n)}</span>`:''}`:''}`;
+
+function draw(focus){
+ $('nav').innerHTML=MODES.map(([k,n])=>`<button data-mode="${k}" aria-pressed="${k===pref.mode}">${n}</button>`).join('');
+ $('sec').innerHTML=`<option value="">All sections</option>`+SEC.map(s=>`<option value="${s[0]}">${s[1]} (${s[2].length})</option>`).join('');
+ $('set').value=pref.set;$('sec').value=pref.sec;$('dir').value=pref.dir;$('dirl').hidden=/sheet|listen/.test(pref.mode);
+ store.set('kt-pref',pref);
+ const st=$('stage');
+ if(pref.mode==='sheet'){st.innerHTML=`<input id="find" type="search" placeholder="Search English or Japanese" aria-label="Search terms"><div id="list"></div>`;list('');return}
+ if(S.none){st.innerHTML=`<div class="face"><span class="q">Nothing left here</span><span class="hint">You have learned every term in this choice. Pick another section, or switch to Everything.</span></div>`;return}
+ if(S.done)return finish();
+ const c=S.q[S.i],t=BY[c.id],left=S.q.length-S.i,exam=S.mode==='exam';
+ let h=`<div class="bar"><i style="width:${100*S.i/S.q.length}%"></i></div><div class="meta"><span>${exam?`Question ${S.i+1} of ${S.q.length}`:`${left} to go in this round`}</span><span>${exam?'Results at the end':known(t)?'Learned':lvl(t)?'One more to learn it':'Still learning'}</span></div>`;
+ if(S.mode==='cards'){
+  h+=S.step?`<div class="face">${face(t,c.d,1)}</div>${heard(t)}<div class="row"><button data-go="miss">Practice again</button><button class="pri" data-go="hit">I knew it</button></div>`
+  :`<button class="face" data-go="flip">${face(t,c.d)}<span class="hint">Say the answer out loud, then tap to check</span></button>`;
+ }else{
+  h+=S.mode==='listen'?`<div class="face"><span class="hint">${E(t.name)}</span><button class="big pri" data-say="${t.id}" aria-label="Play the word">${ICON}</button>${S.step?`<span class="q a">${E(t.ja)}</span>${syl(t)}`:`<span class="hint">What does it mean?</span>`}<button class="say" style="width:auto;padding:0 14px" data-say="${t.id}" data-slow="1">Slowly</button><span class="hint" id="snd" role="status"></span></div>`:`<div class="face">${face(t,c.d)}</div>`;
+  const ok=S.step&&S.res;
+  if(S.mode==='type'){
+   h+=S.step?'':`<form id="f" class="row"><input id="typed" style="flex:3 1 220px" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Your answer" placeholder="${c.d==='f'&&t.s!=='gen'?'Type the Japanese':'Type the answer'}"><button class="pri">Check</button><button type="button" data-go="skip">I don’t know</button></form>`;
+  }else h+=`<div class="ch">${c.c.map((x,i)=>`<button data-pick="${i}" ${S.step?'disabled':''} class="${S.step?(x===ans(t,c.d)?'ok':i===S.pick?'no':''):''}">${E(x)}</button>`).join('')}</div>`;
+  if(S.step){
+   h+=`<p class="fb ${ok?'ok':'no'}">${ok===2||ok&&S.mode!=='type'?'Correct.':ok?'Correct, but check the spelling.':'Not quite.'}${S.mode==='type'?` ${E(ans(t,c.d))}`:ok?'':` It’s ${E(ans(t,c.d))}.`}</p>${S.mode==='type'&&S.pick&&ok!==2?`<p class="hint">You typed: ${E(S.pick)}</p>`:''}${S.mode==='listen'?'':syl(t)}${t.n?`<p class="hint">${E(t.n)}</p>`:''}${S.mode==='listen'?'':heard(t)}<div class="row"><button class="pri" data-go="next">Next</button></div>`}
+ }
+ st.innerHTML=h;if(S.mode==='listen'&&!S.step&&auto)play(t);
+ if(focus){const f=$('typed')||st.querySelector('[data-go=next],[data-go=flip],[data-go=hit]');f?.focus({preventScroll:true});if(S.step)f?.scrollIntoView({block:'nearest'})}
+}
+function answer(res,pick){const c=S.q[S.i],t=BY[c.id];S.res=res;S.pick=pick;
+ if(!S.log.some(l=>l.id===c.id))S.log.push({id:c.id,d:c.d,ok:!!res,you:S.mode!=='type'&&S.mode!=='cards'?c.c[pick]:pick});
+ mark(t,!!res);
+ if(!res&&S.mode!=='exam')S.q.splice(Math.min(S.i+4,S.q.length),0,card(t));
+ if(S.mode==='exam'||S.mode==='cards')next();else{S.step=1;draw(1)}}
+function next(){S.i++;S.step=0;S.res=S.pick=null;auto=1;if(S.i>=S.q.length)S.done=true;draw(1)}
+function finish(){const right=S.log.filter(l=>l.ok).length,miss=S.log.filter(l=>!l.ok),exam=S.mode==='exam';
+ $('stage').innerHTML=`<div class="face"><span class="q">${right} of ${S.total} right${exam?'':' first time'}</span><span class="hint">${miss.length?'The ones below are worth another go.':'Nothing missed. Try another section or a harder mode.'}</span></div>
+ <div class="row">${miss.length?`<button class="pri" data-go="redo">Practice the ${miss.length} missed</button>`:''}<button class="${miss.length?'':'pri'}" data-go="new">${exam?'New exam':'Next round'}</button></div>
+ ${miss.length?`<h3>Missed</h3><ul>${miss.map(l=>{const t=BY[l.id];return`<li><b>${E(ask(t,l.d))}</b><span>${E(ans(t,l.d))}<br>${syl(t)}${exam?`<small>You chose: ${E(l.you)}</small>`:''}</span>${sayBtn(t)}</li>`}).join('')}</ul>`:''}`}
+function list(q){q=q.trim().toLowerCase();const p=pool().filter(t=>!q||(t.en+' '+t.ja+' '+(t.ok||'')+' '+(t.say||'').replace(/[()·]/g,'')).toLowerCase().includes(q));
+ $('list').innerHTML=SEC.map(s=>{const r=p.filter(t=>t.s===s[0]);return r.length?`<h3>${s[1]}</h3><ul>${r.map(t=>`<li class="${known(t)?'known':''}"><b>${E(t.en)}</b><span>${E(t.ja)}${t.k?` <span lang="ja">${t.k}</span>`:''}<br>${syl(t)}${t.n?`<small>${E(t.n)}</small>`:''}</span>${sayBtn(t)}</li>`).join('')}</ul>`:''}).join('')||'<p>No terms match that search.</p>'}
+
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.say)return play(BY[d.say],d.slow);
+ if(d.mode){pref.mode=d.mode;return start()}
+ if(d.pick)return answer(S.q[S.i].c[d.pick]===ans(BY[S.q[S.i].id],S.q[S.i].d)?2:0,+d.pick);
+ if(d.go==='flip'){S.step=1;draw(1)}
+ if(d.go==='hit')answer(2);if(d.go==='miss')answer(0);if(d.go==='skip')answer(0,'');
+ if(d.go==='next')next();if(d.go==='new')start();
+ if(d.go==='redo'){const ids=S.log.filter(l=>!l.ok).map(l=>l.id);if(pref.mode==='exam')pref.mode='cards';start(ids)}
+ if(b.id==='reset'){if(b.dataset.sure){for(const t of ALL)P[t.id]=[0,Date.now()];delete b.dataset.sure;b.textContent='Reset progress';save();start()}
+  else{b.dataset.sure=1;b.textContent='Tap again to erase all progress';setTimeout(()=>{delete b.dataset.sure;b.textContent='Reset progress'},4000)}}});
+document.addEventListener('submit',e=>{e.preventDefault();const v=$('typed').value;if(!v.trim())return;const c=S.q[S.i];answer(check(BY[c.id],c.d,v),v)});
+document.addEventListener('input',e=>{if(e.target.id==='find')list(e.target.value)});
+for(const k of['set','sec','dir'])$(k).addEventListener('change',e=>{pref[k]=e.target.value;start()});
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
+ const b=/^[1-4]$/.test(e.key)&&document.querySelector(`[data-pick="${e.key-1}"]:not(:disabled)`);if(b)b.click()});
+
+start();booted=true;save();
+}
+</script></body></html>
